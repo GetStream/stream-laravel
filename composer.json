@@ -1,6 +1,7 @@
 {
     "name": "get-stream/stream-laravel",
-    "description": "Build newsfeeds and activity feeds on Laravel using getstream.io",
+    "description": "Feeds v2 (legacy) Laravel integration for Stream. For Feeds v3, use getstream/getstream-php.",
+    "abandoned": "getstream/getstream-php",
     "homepage": "https://getstream.io/",
     "keywords": ["getstream", "activity", "newsfeed", "activity feed", "notification feed", "aggregated feed"],
     "license": "BSD-3-Clause",
